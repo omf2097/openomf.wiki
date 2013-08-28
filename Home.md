@@ -1,4 +1,4 @@
 Welcome to the openomf wiki!
 
-At the moment we are maintaining a [TODO](wiki/TODO) list.
+Nothing here at the moment. Our todo list moved to Issues page :)
 
