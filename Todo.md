@@ -1,2 +1,0 @@
-* Menu 
-* In game console
