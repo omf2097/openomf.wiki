@@ -1,4 +1,4 @@
 Welcome to the openomf wiki!
 
 Contents:
-* [Code style](codestyle)
+* [Code style](wiki/codestyle)
