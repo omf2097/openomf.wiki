@@ -14,3 +14,7 @@
 ### Headers
 * Include system headers before library ones
 * Include library headers before local ones
+
+## Identifiers
+* Variables, functions, types and goto labels may only use lowercase letters
+* Constants, enumerators and macros may only use UPPERCASE letters
