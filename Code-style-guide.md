@@ -2,10 +2,10 @@
 ### Names
 * All spaces replaced with underscores
 * Lowercase
-* Functions that belong to a group \<name\> should be named \<name\>_something(...)
+* Functions that belong to a group \<name\> should be named \<name\>\_something(...)
 * Argument list should be expanded to multiple lines, if line length is obviously getting too wide.
-* Getter functions should ideally be named \<prefix\>_get_\<variable\>() or \<prefix\>_\<variable\>()
-* Setter functions should ideally be named \<prefix\>_set_\<variable\>()
+* Getter functions should ideally be named \<prefix\>\_get\_\<variable\>() or \<prefix\>\_\<variable\>()
+* Setter functions should ideally be named \<prefix\>\_set\_\<variable\>()
 
 ### Return values
 * Functions that check if something IS something (eg. object_is_airborne), should return int 0 or 1 for boolean value
