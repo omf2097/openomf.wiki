@@ -2,6 +2,8 @@
 * CMAKE_BUILD_TYPE should be "Release"
 * USE_PNG should be On
 * USE_OGGVORBIS should be On
+* USE_TESTS should be Off
+* For debian builds, CMAKE_INSTALL_PREFIX should be "/usr"
 
 # Files to package
 ## Windows (32/64)
