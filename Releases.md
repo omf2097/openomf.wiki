@@ -17,3 +17,6 @@
 
 ### Debian (32/64)
 Just run `cpack ..`, that should make a good enough package for now.
+
+### MacOSX
+TODO
