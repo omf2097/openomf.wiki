@@ -22,3 +22,6 @@ Just run `cpack ..`, that should make a good enough package for now. Note! Debia
 
 ### MacOSX
 TODO
+
+## Generic release notes points
+* On windows binaries; if you don't know which one to DL, get the 32bit version.
