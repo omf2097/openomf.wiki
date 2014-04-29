@@ -1,12 +1,12 @@
-# Options
+## Options
 * CMAKE_BUILD_TYPE should be "Release"
 * USE_PNG should be On
 * USE_OGGVORBIS should be On
 * USE_TESTS should be Off
 * For debian builds, CMAKE_INSTALL_PREFIX should be "/usr"
 
-# Files to package
-## Windows (32/64)
+## Files to package
+### Windows (32/64)
 * openomf.exe
 * SDL2.dll
 * OpenAL32.dll
@@ -15,5 +15,5 @@
 * "resources/" directory (empty)
 * "plugins/" directory (empty)
 
-## Debian (32/64)
+### Debian (32/64)
 Just run `cpack ..`, that should make a good enough package for now.
