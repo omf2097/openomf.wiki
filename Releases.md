@@ -1,3 +1,5 @@
+This page contains some settings that should be used when compiling and packaging official releases.
+
 ## Options
 * CMAKE_BUILD_TYPE should be "Release"
 * USE_PNG should be On
