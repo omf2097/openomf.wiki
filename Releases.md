@@ -18,7 +18,7 @@ This page contains some settings that should be used when compiling and packagin
 * "plugins/" directory (empty)
 
 ### Debian (32/64)
-Just run `cpack ..`, that should make a good enough package for now.
+Just run `cpack ..`, that should make a good enough package for now. Note! Debian builds should be compiled with submodules on (USE_SUBMODULES=1), so that libdumb and libshadowdive get compiled in. CPack should automatically drop any headers and libraries supplied by these from the official .deb file.
 
 ### MacOSX
 TODO
