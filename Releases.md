@@ -25,7 +25,6 @@ TODO
 
 ## On packaging the plugins
 * xBRZ plugin is GPLv3, and can't probably (not sure) be included in the main openomf package. It should be packaged separately, and some sort of installation instructions written for it.
-## Generic release notes points
 
 ## Generic release notes points
 * On windows binaries; if you don't know which one to DL, get the 32bit version.
