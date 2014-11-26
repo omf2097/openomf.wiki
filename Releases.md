@@ -2,7 +2,7 @@ This page contains some settings that should be used when compiling and packagin
 
 ## Options
 * CMAKE_BUILD_TYPE should be "Release"
-* USE_PNG should be Off
+* USE_PNG should be On
 * USE_OGGVORBIS should be Off
 * USE_TESTS should be Off
 * For debian builds, CMAKE_INSTALL_PREFIX should be "/usr"
