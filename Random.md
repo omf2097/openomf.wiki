@@ -6,7 +6,7 @@
 
 ## HAR anim unk_flag_19
 If > 1, extra string will be appended to anim string.
-* 1 => append extra_str[arm_speed] (possibly divided by 2 ?)
-* 2 => append extra_str[leg_speed] (possibly divided by 2 ?)
+* 1 => append extra_str\[arm_speed\] (possibly divided by 2 ?)
+* 2 => append extra_str\[leg_speed\] (possibly divided by 2 ?)
 * 3,4,5,cat=projectile => append extra_str[game speed ?]
 * Also, pilot/har enhancements may also pick an extra string (?)
