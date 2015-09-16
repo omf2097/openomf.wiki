@@ -5,7 +5,7 @@
 * real_speed_xxx = har_speed_xxx * pilot_power;
 
 ## HAR anim unk_flag_19
-If > 1, extra string will be appended to anim string.
+If > 1, anim string will be replaced with extra string.
 * 1 => append extra_str\[arm_speed\] (possibly divided by 2 ?)
 * 2 => append extra_str\[leg_speed\] (possibly divided by 2 ?)
 * 3,4,5,cat=projectile => append extra_str[game speed ?]
