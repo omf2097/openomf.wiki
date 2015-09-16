@@ -13,4 +13,4 @@ If > 1, anim string will be replaced with extra string.
 
 ## bkdata load_on_start
 * 255 = load this at start ?
-* 254 = load n + rand(10) at start ?
+* 254 = copy animation string from animation[current + rand(10)], that has animation string longer than 2 chars.
