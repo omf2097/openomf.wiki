@@ -10,3 +10,7 @@ If > 1, anim string will be replaced with extra string.
 * 2 => append extra_str\[leg_speed\] (possibly divided by 2 ?)
 * 3,4,5,cat=projectile => append extra_str[game speed ?]
 * Also, pilot/har enhancements may also pick an extra string (?)
+
+## bkdata load_on_start
+* 255 = load this at start ?
+* 254 = load n + rand(10) at start ?
