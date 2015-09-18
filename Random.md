@@ -15,7 +15,7 @@ If > 1, anim string will be replaced with extra string.
 * 255 = load this at start ?
 * 254 = copy animation string from animation[current + rand(10)], that has animation string longer than 2 chars.
 
-# Tags (not sure, must test)
+## Tags (not sure, must test)
 * AC: If har pos > 160, force facing left. If <= 160, force facing right. 
 * BK: If other har is in anim crouching or standing block, make it stand up and face right
 * AD: Only seems to do something when used in animations 5,6,7, but never actually used in those. ????
