@@ -21,6 +21,7 @@ If > 1, anim string will be replaced with extra string.
 * AD: Only seems to do something when used in animations 5,6,7, but never actually used in those. ????
 * CX,CY: Related to x and y slides. Numbers -0.7f, 0.7f somehow related (start and stop of something ?), but only on animations 1-6.
 * CW: Force opponent har to make a face-to-wall collision if it is close enough to one ?
+* AG: Set (the other) har into "taking damage" animation ?
 
 ## AI
 * Each move animation has a counter C.
