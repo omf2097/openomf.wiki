@@ -16,7 +16,6 @@ If > 1, anim string will be replaced with extra string.
 * 254 = copy animation string from animation[current + rand(10)], that has animation string longer than 2 chars.
 
 ## Tags (not sure, must test)
-* AC: If har pos > 160, force facing left. If <= 160, force facing right. 
 * BK: If other har is in anim crouching or standing block, make it stand up and face away from the other har.
 * AD: Only seems to do something when used in animations 5,6,7, but never actually used in those. ????
 * CX,CY: Related to x and y slides. Numbers -0.7f, 0.7f somehow related (start and stop of something ?), but only on animations 1-6.
