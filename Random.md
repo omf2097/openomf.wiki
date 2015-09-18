@@ -21,3 +21,9 @@ If > 1, anim string will be replaced with extra string.
 * AD: Only seems to do something when used in animations 5,6,7, but never actually used in those. ????
 * CX,CY: Related to x and y slides. Numbers -0.7f, 0.7f somehow related (start and stop of something ?), but only on animations 1-6.
 * CW: Force opponent har to make a face-to-wall collision if it is close enough to one ?
+
+## AI
+* Each move animation has a counter C.
+* When C goes over the preference for that category move, something will happen.
+* Each tick raise the counter by one.
+* When the move is done, reset C to 0.
